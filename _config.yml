@@ -1,5 +1,9 @@
-title: Seng Kyaut's Pages
-description: Hacker is a theme for GitHub Pages.
+title: Seng Kyaut
+description: DevSecOps engineer, CTF player, and security-focused builder from Myanmar.
+url: https://sengkyaut.github.io
+baseurl: ""
 show_downloads: false
 google_analytics:
 theme: jekyll-theme-hacker
+plugins:
+  - jekyll-seo-tag
